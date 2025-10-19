@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📋 Task Manager</h1>
+            <p>Simple task management with Docker & Kubernetes</p>
+        </header>
+
+        <main>
+            <!-- Add Task Form -->
+            <section class="add-task">
+                <h2>Add New Task</h2>
+                <form id="taskForm">
+                    <div class="form-group">
+                        <input 
+                            type="text" 
+                            id="taskInput" 
+                            placeholder="Enter your task..." 
+                            required
+                        >
+                        <button type="submit">Add Task</button>
+                    </div>
+                </form>
+            </section>
+
+            <!-- Task List -->
+            <section class="task-list">
+                <h2>Your Tasks</h2>
+                <div id="taskContainer">
+                    <div class="loading">Loading tasks...</div>
+                </div>
+            </section>
+
+            <!-- Stats -->
+            <section class="stats">
+                <div class="stat-item">
+                    <span class="stat-number" id="totalTasks">0</span>
+                    <span class="stat-label">Total Tasks</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" id="completedTasks">0</span>
+                    <span class="stat-label">Completed</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number" id="pendingTasks">0</span>
+                    <span class="stat-label">Pending</span>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>🐳 Running in Docker containers | ☸️ Orchestrated by Kubernetes</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
